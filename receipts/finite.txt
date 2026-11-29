@@ -1,0 +1,1 @@
+Verified power relations and all associativity triples: 564209

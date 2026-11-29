@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The power relation hidden in a transitive triangle</title>
+<style>
+*{box-sizing:border-box}body{background:#efece5;color:#173b39;margin:0;font:18px system-ui,sans-serif}main{max-width:870px;margin:auto;padding:2rem 1.4rem}h1{font:700 clamp(2.2rem,7vw,4.4rem)/1.01 Georgia,serif;margin:0 0 1.1rem}nav{display:flex;flex-wrap:wrap;gap:.5rem}button{font:inherit;color:inherit;background:#fff;border:1px solid #173b39;padding:.45rem .65rem;border-radius:5px}button[aria-pressed=true]{background:#173b39;color:#fff}button:focus-visible{outline:3px solid #a23b23;outline-offset:3px}article{padding:.8rem 0 1rem;border-block:1px solid #88988b;margin:1rem 0}a{color:#173b39}.diagram{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}.diagram span{display:block;background:#fff;border:1px solid #88988b;border-radius:7px;padding:.6rem .7rem;white-space:pre-line}.diagram b{color:#a23b23}
+</style>
+<main>
+<h1>The power relation hidden in a transitive triangle</h1>
+<nav aria-label="Proof steps"><button type="button" aria-pressed="true">Triangle</button>
+<button type="button" aria-pressed="false">Conjugate</button>
+<button type="button" aria-pressed="false">Torsion</button>
+<button type="button" aria-pressed="false">Grading</button></nav>
+<article aria-live="polite">
+<h2>Acyclic triangle, three arrows</h2><div class="diagram"><span>u to v<br>label a</span><b aria-hidden='true'>→</b><span>v to w<br>label b</span><b aria-hidden='true'>→</b><span>u directly to w<br>label c</span></div><p>The arrows are all forward in the vertex order u, v, w, so the graph has no oriented cycle.</p>
+</article>
+<p><a href="../proof/PROOF.md">Read the complete proof</a> · <a href="guide.gif">Animated guide</a></p>
+</main>
+<script>
+const diagrams = [["Acyclic triangle, three arrows", ["u to v|label a", "v to w|label b", "u directly to w|label c"], "The arrows are all forward in the vertex order u, v, w, so the graph has no oriented cycle."], ["Compute the same conjugate twice", ["Conjugate u by v|then by w", "Using u^v = u^a|power ac", "Moving w inside|power c a^b"], "Conjugation respects powers, so agreement of the two calculations gives a new torsion relation for u."], ["Extract the prime-power order bound", ["p = 2|600 = 8 x 75", "p = 3|1008 = 9 x 112", "In pro-p groups|u^8 = 1 or u^9 = 1"], "A torsion element in a pro-p group has p-power order, and each prime-to-p cofactor is irrelevant to that order."], ["Compare the two graded Lie algebras", ["Proposed presentation", "Power of u survives|map u to e_0", "Zassenhaus algebra|power of u vanishes"], "The natural graded map has a nonzero kernel in a finite-dimensional grade, so the grade dimensions differ."]];
+const buttons = Array.from(document.querySelectorAll("nav button"));
+const article = document.querySelector("article");
+function render(index) {
+  const [title,nodes,explanation] = diagrams[index];
+  const heading = document.createElement("h2");
+  heading.textContent = title;
+  const box = document.createElement("div");
+  box.className = "diagram";
+  nodes.forEach((node, position) => {
+    if (position > 0) {
+      const arrow = document.createElement("b");
+      arrow.textContent = "→";
+      arrow.setAttribute("aria-hidden", "true");
+      box.append(arrow);
+    }
+    const card = document.createElement("span");
+    card.textContent = node.split("|").join("\n");
+    box.append(card);
+  });
+  const detail = document.createElement("p");
+  detail.textContent = explanation;
+  article.replaceChildren(heading,box,detail);
+  buttons.forEach((button,position) => button.setAttribute("aria-pressed",String(position === index)));
+}
+buttons.forEach((button,index) => button.addEventListener("click",() => render(index)));
+</script>
+</html>

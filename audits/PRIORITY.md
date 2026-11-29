@@ -1,0 +1,11 @@
+# Q3614 / #110 — source and scope review
+
+**Assessment:** Exact question and conflict with the literal first conclusion of Theorem 9.1 confirmed, high confidence. No earlier exact acyclic obstruction located, moderate confidence.
+
+    u ──a──▶ v ──b──▶ w
+    └────────c──────▶ w
+
+- Question 9.3 uses finite arrow-labelled mixed graphs with no oriented cycles. Equations (9.1)–(9.2) permit these positive labels. Both triangles are transitive and have the required topological order. At p=2, labels (5,3,5) mix valuations 2 and 1. At p=3, (4,4,4) gives only commuting degree-two relations in (9.7). [Leoni–Martínez-Pérez–Weigel, §9](https://arxiv.org/html/2606.27528v1#S9)
+- The p=3 example falls within the printed hypotheses of Theorem 9.1. Its degree-nine discrepancy therefore also conflicts with (9.4). The proof uses the HNN decomposition (9.3) beyond the special graphs invoked immediately beforehand. The link group before adjoining w is the two-generator pro-3 semidirect product with relation u^v=u^4, realized with u of infinite order. The prescribed map u↦u⁴, v↦v⁴ would force u^1008=1, so that map cannot define the required automorphism. The p=2 mixed-label example answers Q9.3 and lies outside the 1+4Z₂ hypothesis of Theorem 9.1. Keep any correction confined to the literal scope and first conclusion actually contradicted. [Theorem 9.1 and preceding decomposition](https://arxiv.org/html/2606.27528v1#S9)
+- Blumer–Quadrelli–Weigel Example 4.7 uses the same pattern of odd-prime power labels on a directed cycle. Their Theorem 4.9 detects failure of Kummerianity outside special orientations, but its conclusion concerns orientations, distinct from the extra Zassenhaus relation. Their Example 4.5 concerns complete specially oriented graphs with commuting ordinary vertices and at most one special vertex. The three-arrow transitive triangle is outside that class. The source’s §8 treats inversion labels. [Blumer–Quadrelli–Weigel, §§4.3–4.4](https://arxiv.org/html/2304.08123#S4.SS3), [Leoni–Martínez-Pérez–Weigel, §8](https://arxiv.org/html/2606.27528v1#S8)
+- Exact-question, erratum and acyclic/transitive torsion searches located no earlier specific counterexample. Since one counterexample challenges a printed theorem, the distinction between the preprint's literal formulation and any intended stronger hypothesis should be visible in the review.

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript associated with this release."
+title: "Acyclic labelled triangles can force extra Zassenhaus relations"
+authors:
+  - name: "DannyExperiments"
+version: "1.0.0"
+repository-code: "https://github.com/DannyExperiments/acyclic-zassenhaus-relations"
+doi: "10.5281/zenodo.24649960"
+preferred-citation:
+  type: article
+  title: "Acyclic labelled triangles can force extra Zassenhaus relations"
+  authors:
+    - name: "DannyExperiments"
+  doi: "10.5281/zenodo.24649960"

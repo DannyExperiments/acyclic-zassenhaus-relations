@@ -1,0 +1,51 @@
+\documentclass[a4paper,11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\DeclareMathSizes{10.95}{10.95}{8}{8}
+\DeclareMathSizes{10}{10}{8}{8}
+\DeclareMathSizes{9}{9}{8}{8}
+\DeclareMathSizes{8}{8}{8}{7}
+\DeclareFontShape{OMX}{cmex}{m}{n}{<->cmex10}{}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\title[Acyclic triangles and Zassenhaus relations]{Acyclic labelled triangles can force extra Zassenhaus relations}
+\begin{document}
+\begin{abstract}
+An acyclic all-arrow triangle may have a Zassenhaus restricted Lie algebra smaller than the algebra given by the proposed degree-two presentation. We give transitive triangles at primes 2 and 3 and show strict dimension loss in grades 8 and 9, respectively.
+\end{abstract}
+\maketitle
+
+\section{The transitive triangle}
+Leoni, Mart\'inez-P\'erez and Weigel ask whether acyclicity of the orientation implies the restricted Lie presentation \cite[Question 9.3 and (9.7)]{lmpw}. We use only the arrows \(u\to v,\ v\to w,\ u\to w\), so \(u,v,w\) is a topological ordering. In the pro-\(p\) group associated with this triangle, let \(a,b,c\) be the respective labels. Writing \(x^y=y^{-1}xy\) for a conjugate gives \(u^v=u^a,\ v^w=v^b,\ u^w=u^c\).
+
+\begin{theorem}
+At \(p=2\), the choice \(a=c=5,b=3\) contradicts the proposed isomorphism in grade 8. At \(p=3\), the choice \(a=b=c=4\) contradicts it in grade 9.
+\end{theorem}
+\begin{proof}
+There are two ways to calculate the conjugate of \(u^v\) by \(w\):
+\[
+(u^v)^w=(u^a)^w=u^{ac},
+\qquad
+(u^v)^w=(u^w)^{\,v^w}=(u^c)^{\,v^b}=u^{ca^b}.
+\]
+The last identity follows by induction on \(j\) from \((u^c)^{v^j}=u^{ca^j}\). Therefore \(u^{c(a^b-a)}=1\). At \(p=2\) the exponent is \(600=8\cdot75\), and the labels have valuations \(v_2(a-1)=v_2(c-1)=2\), \(v_2(b-1)=1\). At \(p=3\) the exponent is \(1008=9\cdot112\), with all three labels congruent to 1 modulo 3. A finite cyclic subgroup of a pro-\(p\) group has \(p\)-power order, so \(u^8=1\) and \(u^9=1\), respectively.
+
+Write \(L\) for the algebra given by (9.7) of \cite{lmpw}. At prime 2 the stated relations are \([v,u]=[w,u]=0\) and \([w,v]=v^{[2]}\). At prime 3 all three brackets vanish. In both cases, map \(u\) to \(e_0\) and \(v,w\) to zero in the abelian graded restricted Lie algebra with basis \(e_j\) in degrees \(p^j\), with \(p\)-operation \(e_j^{[p]}=e_{j+1}\). The map respects every stated relation and implies that the iterated restricted power of \(u\) in grade 8 or 9 is nonzero in \(L\).
+
+The notation \(\operatorname{gr}^{[p]}(G)\) here means the associated graded restricted Lie algebra of the Zassenhaus filtration. It is generated as a restricted Lie algebra by the degree-one vertex classes. Indeed, the Jennings--Lazard product formula for the filtration subgroups \cite[Theorem 4.2]{lmpw} shows the \(n\)th grade is spanned by the classes of the \(p^j\)-powers of length-\(i\) commutators with \(ip^j=n\), and the vertex generators span the Frattini quotient. In grade two the group commutator determined by each arrow is, up to sign, the class of the corresponding source generator raised to the label minus one. At prime 3 all such cubes vanish in grade two. At prime 2 the fourth powers vanish and the square gives \(v^{[2]}\), with sign immaterial. Thus the degree-one assignment gives a graded restricted epimorphism \(L\to\operatorname{gr}^{[p]}(G)\).
+
+The torsion relation makes the corresponding power of \(u\) vanish in the target, so the epimorphism has a nonzero homogeneous kernel in the stated grade. That grade in \(L\) is finite dimensional, since the free restricted Lie algebra on three degree-one generators embeds into the free associative algebra on those generators with its commutator and \(p\)-power operations, and \(L\) is a quotient. Therefore the two grade dimensions differ. This excludes any graded isomorphism.
+\end{proof}
+
+\section{Exact orders in finite quotients}
+The bounds on the order of \(u\) are attained in explicit finite quotients. In each example let \(m=8\) or \(9\), respectively, and take \(C_m\rtimes(C_p\times C_p)\), with generators \(v,w\) of the two commuting factors acting by right conjugation on a cyclic generator \(u\) as multiplication by \(a,c\). For the first example \(5^2\equiv1\pmod8\); for the second \(4^3\equiv1\pmod9\). Hence these actions are well-defined. The missing relation \(v^w=v^b\) also holds, since \(v^w=v\) and \(b\equiv1\pmod p\). This exhibits quotients of the presented pro-\(p\) groups in which \(u\) has order \(m\). The dimension obstruction uses only the upper bound on the order.
+
+\section{Scope}
+The examples have a directed path of length two, with an arrow entering and an arrow leaving the middle vertex. The \(p=2\) example uses mixed labels, including 3. The \(p=3\) example lies within the displayed all-labels hypothesis of Theorem 9.1 if one reads that theorem literally for all acyclic arrow graphs. Its proof invokes (9.3), introduced for special mixed graphs. To see the problem with extending the construction, start with the two-generator pro-3 group \(u^v=u^4\). Its \(u\) has infinite order, as witnessed by the semidirect product of two copies of \(\mathbb Z_3\) with multiplication-by-4 right action. The proposed endomorphism \(u\mapsto u^4,\ v\mapsto v^4\) would then force \(u^{1008}=1\), by the same exponent computation. The counterexample does not address conclusions under the stronger special orientation condition.
+
+\sloppy
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

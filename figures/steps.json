@@ -1,0 +1,7 @@
+{"title":"The power relation hidden in a transitive triangle",
+ "tabs":["Triangle","Conjugate","Torsion","Grading"],
+ "steps":[
+ ["Acyclic triangle, three arrows",["u to v|label a","v to w|label b","u directly to w|label c"],"The arrows are all forward in the vertex order u, v, w, so the graph has no oriented cycle."],
+ ["Compute the same conjugate twice",["Conjugate u by v|then by w","Using u^v = u^a|power ac","Moving w inside|power c a^b"],"Conjugation respects powers, so agreement of the two calculations gives a new torsion relation for u."],
+ ["Extract the prime-power order bound",["p = 2|600 = 8 x 75","p = 3|1008 = 9 x 112","In pro-p groups|u^8 = 1 or u^9 = 1"],"A torsion element in a pro-p group has p-power order, and each prime-to-p cofactor is irrelevant to that order."],
+ ["Compare the two graded Lie algebras",["Proposed presentation","Power of u survives|map u to e_0","Zassenhaus algebra|power of u vanishes"],"The natural graded map has a nonzero kernel in a finite-dimensional grade, so the grade dimensions differ."]]}

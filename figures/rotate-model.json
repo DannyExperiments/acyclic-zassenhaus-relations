@@ -1,0 +1,61 @@
+{
+  "title": "Two conjugations of the first generator",
+  "caption": "Height orders u, v, w. Arrows u→v, v→w and u→w carry labels a, b, c. The two evaluations force u raised to c(a^b−a) to equal one. At (a,b,c)=(5,3,5) this exponent is 600, giving u⁸=1 in the pro-2 group.",
+  "points": [
+    [
+      "u",
+      0,
+      0,
+      0
+    ],
+    [
+      "v",
+      1,
+      -1,
+      1
+    ],
+    [
+      "w",
+      0,
+      1,
+      2
+    ]
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      0,
+      2
+    ]
+  ],
+  "axes": [
+    "Layout x",
+    "Layout y",
+    "Topological level"
+  ],
+  "note": "Only height is an ordering coordinate. Edge colors identify the actual conjugation labels.",
+  "problem": "Q3614",
+  "legend": [
+    "u→v: 5",
+    "v→w: 3",
+    "u→w: 5"
+  ],
+  "arrows": true,
+  "edgeGroups": [
+    0,
+    1,
+    2
+  ],
+  "pointGroups": [
+    0,
+    1,
+    2
+  ]
+}

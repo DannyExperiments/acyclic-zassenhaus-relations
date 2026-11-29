@@ -1,0 +1,4 @@
+'TrianglePowers.repeated_power' depends on axioms: [propext]
+'TrianglePowers.conjugation_triangle' depends on axioms: [propext]
+'TrianglePowers.twoAdicFactors' does not depend on any axioms
+'TrianglePowers.threeAdicFactors' does not depend on any axioms
